@@ -9,14 +9,6 @@
             "link": "https://arxiv.org/pdf/2610.35263v1"
         },
         {
-            "title": "The Dialectical Theorem: The future of universities, mathematics departments, and training of human mathematicians",
-            "year": "October 2026",
-            "date": "2026-10-09",
-            "authors": "Thomas Koberda, Alex Kontorovich",
-            "abstract": "We consider the future of mathematics as a profession in a world where artificial intelligence may surpass human mathematicians in essentially every technical task. Through an informal dialogue, we explore why human mathematical expertise might nevertheless remain valuable, what kinds of expertise universities should cultivate, and how graduate education might adapt. We also discuss the institutional and economic uncertainties that threaten the continued existence of a thriving mathematical profession, even if the value of human mathematical understanding endures.",
-            "link": "https://arxiv.org/pdf/2610.14362v1"
-        },
-        {
             "title": "What the submission does not show: Complexifying cognitive offloading in students' mathematical work with LLMs",
             "year": "October 2026",
             "date": "2026-10-22",
@@ -39,6 +31,14 @@
             "authors": "Sayomi Kamimoto",
             "abstract": "A herd of animals often follows a leader who sets the direction of travel. The leader sometimes turns unexpectedly and the followers reshuffle. Yet the herd regroups itself and stays coherent. Our work aims to understand the herding behavior mathematically. We construct a minimal discrete-time nonequilibrium dynamical system with one-way coupling, and the minimal structure allows an exact analysis. Take the location of each follower in the frame of the leader. The recorded locations form a distribution. The limit of the distribution is the asymptotic spatial measure, whose geometric representation we study. The dynamics of the herd have an exact operator representation with two factors, the operator of a fixed leader-follower pair and the operator of the interaction rules, which reshuffle the pairs. We show that the influence of the leader passes through some follower more than once. As a result, two followers can have reciprocal influence, despite the one-way coupling.",
             "link": "https://arxiv.org/pdf/2610.23992v1"
+        },
+        {
+            "title": "Research profiles and the mathematical landscape: A grassroots proposal for mathematics with AI",
+            "year": "October 2026",
+            "date": "2026-10-22",
+            "authors": "Helmut H. W. Hofer",
+            "abstract": "Repeated mathematical work with AI leaves behind corrections, failed arguments, and sometimes useful ways of asking questions. I propose keeping these in a research profile that the mathematician develops and controls. The profile marks parts of the mathematical landscape according to the researcher's understanding and makes those markings available to later work with AI. This suggests experiments with individual profiles, shared readings of papers, and graduate education. It also raises mathematical questions about the landscape itself: its connections, distances, and changes under discovery. I describe two examples, searching for branches of mathematics with a common base and recovering useful questions from the history of Floer theory. The aim is to give mathematicians something to try and a part in deciding how mathematical AI develops.",
+            "link": "https://arxiv.org/pdf/2610.31804v1"
         }
     ],
     "last_year": [
