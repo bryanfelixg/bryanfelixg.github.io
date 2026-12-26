@@ -1,6 +1,8 @@
 # Personal academic site
 
-This is a static GitHub Pages site. To preview the home, publications, and readings pages locally, run `python -m http.server 8000` at the repository root and open `http://localhost:8000/`. The readings page needs HTTP rather than `file://` to load its saved JSON.
+This is a static GitHub Pages site. To preview it locally, run `python -m http.server 8000` at the repository root and open `http://localhost:8000/`. The readings page needs HTTP rather than `file://` to load its saved JSON.
+
+The home, publications, and readings pages share `css/homestyle.css` for the blue-and-gray palette, typography, and responsive layout. Their masthead navigation is written in each HTML page so it works without JavaScript.
 
 ## Publishing and scheduled readings
 

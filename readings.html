@@ -3,16 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bryan Félix - Readings">
-  <title>Readings</title>
-
-  <!-- Fonts -->
+  <meta name="description" content="Curated arXiv and bioRxiv preprints in applied mathematics, machine learning, and mathematical biology.">
+  <title>Readings | Bryan Félix</title>
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Favicon -->
   <link rel="icon" href="global/captain_otter.ico">
-
-  <!-- Stylesheet -->
   <link rel="stylesheet" href="css/homestyle.css">
 
   <!-- MathJax for LaTeX -->
@@ -30,64 +24,62 @@
   <script defer src="jss/readings.js"></script>
 
 </head>
-
 <body>
-
-<div class="wrapper">
-
-  <header>
-    <div class="container">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="wrapper">
+    <header class="masthead">
+      <div class="container">
+        <p class="eyebrow"><a href="index.html">Bryan Félix</a></p>
         <h1>Readings</h1>
         <p class="author-subtitle">Selected preprints in applied mathematics, machine learning, and mathematical biology.</p>
+        <nav class="navbar" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="readings.html" aria-current="page">Readings</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container page-body">
+      <main id="main" tabindex="-1">
+        <nav class="reading-sources" aria-label="Preprint sources">
+          <span>Browse by source</span>
+          <a href="#arxiv">arXiv</a>
+          <a href="#biorxiv">bioRxiv</a>
+        </nav>
+        <noscript><p>JavaScript is needed to display the saved reading lists.</p></noscript>
+        <section id="arxiv" class="readings-list">
+          <h2>arXiv</h2>
+          <h3>Past Month</h3>
+          <ul id="articles-list-last-month" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+          <h3>Past Year</h3>
+          <ul id="articles-list-last-year" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+          <h3>Past Five Years</h3>
+          <ul id="articles-list-last-5-years" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+          <h3>All Time</h3>
+          <ul id="articles-list-all-time" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+        </section>
+        <section id="biorxiv" class="readings-list">
+          <h2>bioRxiv</h2>
+          <h3>Past Year</h3>
+          <ul id="articles-biorxiv" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+        </section>
+      </main>
+
+      <aside class="sidebar" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">About the Selection</h2>
+        <p>The arXiv lists are ranked by relevance and may overlap. The bioRxiv list shows up to three matches per month from <a href="https://europepmc.org/">Europe PMC</a>, newest months first. The lists refresh daily when their sources are available.</p>
+      </aside>
     </div>
-  </header>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar" aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="readings.html" aria-current="page">Readings</a></li>
-        </ul>
-    </nav>
-
-  <div class="container">
-    <main>
-      <p class="reading-sources">Browse: <a href="#arxiv">arXiv</a> &middot; <a href="#biorxiv">bioRxiv</a></p>
-      <noscript><p>JavaScript is needed to display the saved reading lists.</p></noscript>
-      <section id="arxiv" class="publications-list readings-list">
-        <h2>arXiv</h2>
-        <h3>Past Month</h3>
-        <ul id="articles-list-last-month" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-        <h3>Past Year</h3>
-        <ul id="articles-list-last-year" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-        <h3>Past Five Years</h3>
-        <ul id="articles-list-last-5-years" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-        <h3>All Time</h3>
-        <ul id="articles-list-all-time" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-      </section>
-      <section id="biorxiv" class="publications-list readings-list">
-        <h2>bioRxiv</h2>
-        <h3>Past Year</h3>
-        <ul id="articles-biorxiv" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-      </section>
-    </main>
-
-    <aside class="sidebar">
-        <p><b>About these lists:</b> The daily refresh searches for topics including dynamical systems, sensitivity analysis, and machine learning. The arXiv lists are ranked by relevance and may overlap. The bioRxiv list shows up to three matches per month from <a href="https://europepmc.org/">Europe PMC</a>, newest months first. If a source is unavailable, its last saved list remains visible.</p>
-    </aside>
   </div>
 
-</div>
-
-<footer>
-    <div class="footer-container">
-        <p>
-        &copy; 2024 Bryan Félix. All Rights Reserved. &nbsp;
-        Contact: <a href="mailto:felix077@alumni.umn.edu">felix077[at]alumni.umn.edu</a>.</p>
+  <footer>
+    <div class="container footer-container">
+      <p>&copy; 2024 Bryan Félix</p>
+      <p>Contact: <a href="mailto:felix077@alumni.umn.edu">felix077[at]alumni.umn.edu</a></p>
     </div>
-</footer>
-
-
+  </footer>
 </body>
 </html>

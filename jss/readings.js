@@ -16,19 +16,19 @@ function renderArticle(article, hosts) {
 
     const item = document.createElement('li');
     const citation = document.createElement('p');
+    citation.className = 'reading-citation';
     const link = document.createElement('a');
     link.href = url.href;
     link.textContent = article.title;
     citation.append(link);
 
-    const date = article.year ?? article.posted;
-    if (date && date !== 'N/A') {
-        citation.append(` (${date}).`);
-    }
-    if (article.authors && article.authors !== 'N/A') {
-        const authors = document.createElement('b');
-        authors.textContent = article.authors;
-        citation.append(' ', authors);
+    const metadata = [article.authors, article.year ?? article.posted]
+        .filter(value => value && value !== 'N/A');
+    if (metadata.length) {
+        const details = document.createElement('span');
+        details.className = 'entry-meta';
+        details.textContent = metadata.join(' \u00b7 ');
+        citation.append(details);
     }
     item.append(citation);
 

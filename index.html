@@ -3,83 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bryan Félix - Personal notes and links to other files.">
-  <title>Homepage</title>
-
-  <!-- Fonts -->
+  <meta name="description" content="Bryan Félix, PhD, Senior ITQ Data Scientist at General Mills. Applied mathematics, research publications, and curated readings.">
+  <title>Bryan Félix | Data Science and Applied Mathematics</title>
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Favicon -->
   <link rel="icon" href="global/captain_otter.ico">
-
-  <!-- Stylesheet for Homepage -->
   <link rel="stylesheet" href="css/homestyle.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="wrapper">
+    <header class="masthead">
+      <div class="container">
+        <h1>Bryan Félix, PhD</h1>
+        <p class="author-subtitle">Data Scientist &amp; Applied Mathematician</p>
+        <nav class="navbar" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="readings.html">Readings</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-<div class="wrapper">
-
-  <header>
-    <div class="container">
-        <h1>Hello, this is Bryan!</h1>
-        <p class="author-subtitle">This is my website where I share about myself and host my notes and writings.</p>
-    </div>
-  </header>
-
-  <nav class="navbar" aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="readings.html">Readings</a></li>
-    </ul>
-  </nav>
-
-  <div class="container">
-
-    <main>
+    <div class="container page-body">
+      <main id="main" tabindex="-1">
         <section class="intro">
-        <p>Hello! I'm Bryan (Félix), and this is my personal collection of notes, writings, and projects.  I am currently a Data Scientist for Hennepin County in Minnesota. My work involves applying statistical and machine learning methods to public domain datasets. I also contribute to the development of data-related software for mainstream use. </p>
-
-        <p>I earned my doctorate in mathematics from the University of Minnesota - Twin Cities. My dissertation explored applications of modern mathematics to biological systems modeling, particularly using topological arguments to analyze complex dynamical systems.  My dissertation also included work on sensitivity analysis, numerical methods for partial differential equations (PDEs), and machine learning techniques for optimization. You can find the dissertation text in one of the links below.</p>
+          <h2>About</h2>
+          <p>I am a Senior ITQ Data Scientist at General Mills in Minneapolis. I develop mechanistic and statistical models for food research and development and build applications that researchers can use in their work. My current work includes physics-based simulation, Bayesian uncertainty quantification, and computer vision.</p>
+          <p>Previously, I led population and government analytics as a Principal Data Scientist at Hennepin County. As a National Science Foundation Graduate Research Fellow at the University of Minnesota Twin Cities, I used differential equations and reaction network theory to study cell migration and cytoskeletal dynamics.</p>
         </section>
 
         <section class="links">
-            <h2>Quick Links</h2>
-            <ul>
-                <li><a href="docs/bryan_felix_thesis.pdf" target="_blank">Doctoral Dissertation</a></li>
-                <li><a href="publications.html">Publications</a></li>
-                <li><a href="readings.html">Curated Articles</a></li>
-                <!-- <li><a href="notes.html">My Notes</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="about.html">About Me</a></li> -->
-            </ul>
+          <h2>Education</h2>
+          <ul class="resource-list" role="list">
+            <li><strong>PhD, Applied Mathematics</strong><span class="entry-meta">University of Minnesota Twin Cities &middot; 2023</span></li>
+            <li><strong>MS, Mathematics</strong><span class="entry-meta">University of Minnesota Twin Cities &middot; 2020</span></li>
+            <li><strong>BS, Applied Mathematics</strong><span class="entry-meta">The University of Texas at Austin &middot; 2016</span></li>
+          </ul>
         </section>
 
-    </main>
+        <section class="links">
+          <h2>Research and Readings</h2>
+          <ul class="resource-list" role="list">
+            <li>
+              <a href="docs/bryan_felix_thesis.pdf" target="_blank" rel="noopener">Doctoral dissertation (PDF)</a>
+              <span class="entry-meta">Mathematical modeling of cell migration</span>
+            </li>
+            <li>
+              <a href="publications.html">Selected publications</a>
+              <span class="entry-meta">Mathematical biology, cell signaling, and chemical reaction networks</span>
+            </li>
+            <li>
+              <a href="readings.html">Curated preprints</a>
+              <span class="entry-meta">A reading list from arXiv and bioRxiv</span>
+            </li>
+          </ul>
+        </section>
+      </main>
 
-
-    <div class="sidebar-container">
-        <aside class="sidebar">
-            <p><b>Note: </b>The website is under continuous development.</p>
-        </aside>
-
-        <aside class="sidebar">
-            <p><b>Contact: </b> <a href="mailto:felix077@alumni.umn.edu">felix077[at]alumni.umn.edu</a>.</p>
-        </aside>
+      <aside class="sidebar" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Research Interests</h2>
+        <p>Dynamical systems, mathematical biology, mechanistic modeling, and uncertainty quantification.</p>
+      </aside>
     </div>
-
   </div>
 
-</div>
-
-<footer>
-    <div class="footer-container">
-        <p>
-        &copy; 2024 Bryan Félix. All Rights Reserved. &nbsp;
-        Contact: <a href="mailto:felix077@alumni.umn.edu">felix077[at]alumni.umn.edu</a>.</p>
+  <footer>
+    <div class="container footer-container">
+      <p>&copy; 2024 Bryan Félix</p>
+      <p>Contact: <a href="mailto:felix077@alumni.umn.edu">felix077[at]alumni.umn.edu</a></p>
     </div>
-</footer>
-
+  </footer>
 </body>
 </html>
