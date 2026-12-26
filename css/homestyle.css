@@ -78,6 +78,7 @@ a:hover {
 
 main {
     flex: 1;
+    min-width: 0;
 }
 
 /* ================= Links Class ================= */
@@ -113,6 +114,7 @@ main {
     margin: 0;
     padding: 0;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
 }
 
@@ -125,6 +127,10 @@ main {
     color: #0056b3;
 }
 
+.navbar a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
 /* ================= Sidebar ================= */
 
 .sidebar-container {
@@ -186,6 +192,24 @@ footer p {
     line-height: 1.6;
 }
 
+.readings-list {
+    overflow-wrap: anywhere;
+}
+
+.readings-list li > p {
+    margin-bottom: 0;
+}
+
+.readings-list summary {
+    color: #0056b3;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.reading-sources a {
+    text-decoration: underline;
+}
+
 /* ================= Responsive Design ================= */
 
 @media (max-width: 600px) {
@@ -193,8 +217,18 @@ footer p {
         flex-direction: column;
     }
 
+    main {
+        width: 100%;
+    }
+
     .sidebar {
-        display: none;
+        box-sizing: border-box;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .navbar li {
+        margin: 0 8px;
     }
 
     header {

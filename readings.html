@@ -18,17 +18,16 @@
   <!-- MathJax for LaTeX -->
   <script>
     window.MathJax = {
+      loader: {load: ['ui/safe']},
+      startup: {typeset: false},
       tex: {
         inlineMath: [['\\(', '\\)']],
         displayMath: [['\\[', '\\]']]
       }
     };
   </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>  
-
-  <!-- Articles Population Script -->
-  <script defer src="../jss/biorxiv.js"></script>
-  <script defer src="../jss/articles.js"></script>
+  <script id="readings-mathjax" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script defer src="jss/readings.js"></script>
 
 </head>
 
@@ -39,51 +38,43 @@
   <header>
     <div class="container">
         <h1>Readings</h1>
-        <p class="author-subtitle">Curated articles from ArXiv and BioRxiv based on personal interests.</p>
+        <p class="author-subtitle">Selected preprints in applied mathematics, machine learning, and mathematical biology.</p>
     </div>
   </header>
 
     <!-- Navigation Bar -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="publications.html">Publications</a></li>
-          <li><a href="readings.html">Readings</a></li>
+          <li><a href="readings.html" aria-current="page">Readings</a></li>
         </ul>
     </nav>
 
   <div class="container">
     <main>
-      <!-- ArXiv Articles -->
-      <section class="publications-list">
-        <h2>Articles from ArXiV</h2>
-        <h3>Relevant Articles in the Last Month</h3>
-        <ul id="articles-list-last-month">
-          <!-- Content will be dynamically loaded by jss/articles.js -->
-        </ul>
-        <h3>Relevant Articles in the Last Year</h3>
-        <ul id="articles-list-last-year">
-          <!-- Content will be dynamically loaded by jss/articles.js -->
-        </ul>
-        <h3>Relevant Articles in the Last 5 Years</h3>
-        <ul id="articles-list-last-5-years">
-          <!-- Content will be dynamically loaded by jss/articles.js -->
-        </ul>
-        <h3>Relevant Articles of All Time</h3>
-        <ul id="articles-list-all-time">
-          <!-- Content will be dynamically loaded by jss/articles.js -->
-        </ul>
-
-        <h2>Articles from bioRxiV</h2>
+      <p class="reading-sources">Browse: <a href="#arxiv">arXiv</a> &middot; <a href="#biorxiv">bioRxiv</a></p>
+      <noscript><p>JavaScript is needed to display the saved reading lists.</p></noscript>
+      <section id="arxiv" class="publications-list readings-list">
+        <h2>arXiv</h2>
+        <h3>Past Month</h3>
+        <ul id="articles-list-last-month" aria-live="polite"><li>Loading articles&hellip;</li></ul>
         <h3>Past Year</h3>
-        <ul id="articles-biorxiv">
-          <!-- Content will be dynamically loaded by jss/articles.js -->
-        </ul>
+        <ul id="articles-list-last-year" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+        <h3>Past Five Years</h3>
+        <ul id="articles-list-last-5-years" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+        <h3>All Time</h3>
+        <ul id="articles-list-all-time" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+      </section>
+      <section id="biorxiv" class="publications-list readings-list">
+        <h2>bioRxiv</h2>
+        <h3>Past Year</h3>
+        <ul id="articles-biorxiv" aria-live="polite"><li>Loading articles&hellip;</li></ul>
       </section>
     </main>
 
     <aside class="sidebar">
-        <p><b>Note:</b> This list is updated daily based on personal preferences. The script searches for articles related to dynamical systems, mathematical biology, machine learning, and systems biology, among other things.  Articles are sorted by relevance. Although I have noticed that results are sometimes inconsistent, especially those fetched from bioRxiv.  In any case, this list is a tool for me to keep up with current publications.</p>
+        <p><b>About these lists:</b> The daily refresh searches for topics including dynamical systems, sensitivity analysis, and machine learning. The arXiv lists are ranked by relevance and may overlap. The bioRxiv list shows up to three matches per month from <a href="https://europepmc.org/">Europe PMC</a>, newest months first. If a source is unavailable, its last saved list remains visible.</p>
     </aside>
   </div>
 

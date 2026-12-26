@@ -1,2 +1,4 @@
 .DS_Store
 Scratch
+.venv/
+__pycache__/

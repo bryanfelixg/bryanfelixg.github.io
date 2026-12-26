@@ -1,40 +1,87 @@
-name: Update Site Content
+name: Refresh and publish site
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"  # Runs daily at midnight UTC
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-publishing
+  cancel-in-progress: false
 
 jobs:
-  update-content:
+  prepare:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      artifact-id: ${{ steps.upload.outputs.artifact_id }}
     steps:
-      - name: Check out the repository
-        uses: actions/checkout@v3
-  
-      - name: Set up Python
-        uses: actions/setup-python@v4
+      - uses: actions/checkout@v7
         with:
-         python-version: '3.9.19'
-  
-      - name: Install dependencies
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: python/requirements.txt
+      - name: Install and test feed tools
         run: |
-         python -m pip install --upgrade pip
-         pip install arxiv
-         pip install requests
-         pip install beautifulsoup4
-  
-      - name : Run Python scripts
+          python -m pip install -r python/requirements.txt
+          python -m unittest discover -s python
+      - name: Refresh arXiv
+        id: arxiv
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python python/arxiv_script.py
+      - name: Refresh bioRxiv
+        id: biorxiv
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python python/biorxiv_script.py
+      - name: Save changed snapshots
+        if: github.event_name != 'push'
         run: |
-          python python/arxiv_script.py
-          python python/biorxiv_script.py
-  
-      - name: Commit and push
+          git add -- assets/articles.json assets/biorxiv.json
+          if git diff --cached --quiet; then
+            echo "Feed snapshots are unchanged."
+          else
+            git -c user.name="GitHub Actions Bot" -c user.email="actions@github.com" \
+              commit -m "Update site content via GitHub Actions"
+            git push origin HEAD:main
+          fi
+      - name: Package the static site
         run: |
-          git config --global user.name "GitHub Actions Bot"
-          git config --global user.email "actions@github.com"
-          git add assets/articles.json
-          git add assets/biorxiv.json
-          git commit -m "Update site content via GitHub Actions" || echo "No changes to commit"
-          git push
+          mkdir _site
+          git archive HEAD assets css dataquality docs global index.html jss notes publications.html pyscript readings.html | tar -x -C _site
+      - uses: actions/upload-pages-artifact@v5
+        id: upload
+        with:
+          path: _site
+      - name: Report refresh failures
+        if: steps.arxiv.outcome == 'failure' || steps.biorxiv.outcome == 'failure'
+        run: |
+          echo "::error::Feed refresh incomplete (arXiv: ${{ steps.arxiv.outcome }}, bioRxiv: ${{ steps.biorxiv.outcome }}). The last saved snapshot is used for each failed source."
+          exit 1
+
+  deploy:
+    needs: prepare
+    # A failed upstream fetch should not block publishing a valid site artifact.
+    if: ${{ !cancelled() && needs.prepare.outputs.artifact-id != '' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment
