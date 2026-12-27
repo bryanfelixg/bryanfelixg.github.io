@@ -3,21 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Curated arXiv and bioRxiv preprints in applied mathematics, machine learning, and mathematical biology.">
+  <meta name="description" content="A research reading list of recent preprints and journal articles in mathematics, machine learning, systems biology, and mathematics education.">
   <title>Readings | Bryan Félix</title>
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" href="global/captain_otter.ico">
   <link rel="stylesheet" href="css/homestyle.css">
 
-  <!-- MathJax for LaTeX -->
   <script>
     window.MathJax = {
       loader: {load: ['ui/safe']},
       startup: {typeset: false},
-      tex: {
-        inlineMath: [['\\(', '\\)']],
-        displayMath: [['\\[', '\\]']]
-      }
+      tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}
     };
   </script>
   <script id="readings-mathjax" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -31,7 +27,7 @@
       <div class="container">
         <p class="eyebrow"><a href="index.html">Bryan Félix</a></p>
         <h1>Readings</h1>
-        <p class="author-subtitle">Selected preprints in applied mathematics, machine learning, and mathematical biology.</p>
+        <p class="author-subtitle">Recent preprints and journal articles, organized around my research and teaching interests.</p>
         <nav class="navbar" aria-label="Main navigation">
           <ul>
             <li><a href="index.html">Home</a></li>
@@ -44,33 +40,57 @@
 
     <div class="container page-body">
       <main id="main" tabindex="-1">
-        <nav class="reading-sources" aria-label="Preprint sources">
-          <span>Browse by source</span>
-          <a href="#arxiv">arXiv</a>
-          <a href="#biorxiv">bioRxiv</a>
-        </nav>
-        <noscript><p>JavaScript is needed to display the saved reading lists.</p></noscript>
-        <section id="arxiv" class="readings-list">
-          <h2>arXiv</h2>
-          <h3>Past Month</h3>
-          <ul id="articles-list-last-month" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-          <h3>Past Year</h3>
-          <ul id="articles-list-last-year" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-          <h3>Past Five Years</h3>
-          <ul id="articles-list-last-5-years" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-          <h3>All Time</h3>
-          <ul id="articles-list-all-time" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
-        </section>
-        <section id="biorxiv" class="readings-list">
-          <h2>bioRxiv</h2>
-          <h3>Past Year</h3>
-          <ul id="articles-biorxiv" role="list" aria-live="polite"><li>Loading articles&hellip;</li></ul>
+        <section class="readings-list" aria-labelledby="browse-heading">
+          <h2 id="browse-heading">Browse the reading list</h2>
+          <div id="reading-filters" class="reading-filters" hidden>
+            <label for="reading-topic">Topic
+              <select id="reading-topic">
+                <option value="">All topics</option>
+                <option value="mathematics">Mathematics</option>
+                <option value="pde">Partial differential equations</option>
+                <option value="ml">Machine learning</option>
+                <option value="piml">Physics-informed machine learning</option>
+                <option value="systems-biology">Systems biology</option>
+                <option value="dynamical-systems">Dynamical systems</option>
+                <option value="math-education">Mathematics education</option>
+                <option value="foundation-models">Foundation models</option>
+              </select>
+            </label>
+            <label for="reading-source">Source
+              <select id="reading-source">
+                <option value="">All sources</option>
+                <option value="arxiv">arXiv preprints</option>
+                <option value="biorxiv">bioRxiv preprints</option>
+                <option value="journals">Journal articles</option>
+              </select>
+            </label>
+            <label for="reading-period">Published or posted
+              <select id="reading-period">
+                <option value="">All saved dates</option>
+                <option value="30">Past 30 days</option>
+                <option value="90">Past 90 days</option>
+              </select>
+            </label>
+            <label for="reading-search">Title, author, or journal
+              <input id="reading-search" type="search" placeholder="e.g. neural operators">
+            </label>
+          </div>
+          <p id="reading-status" class="reading-status" role="status"></p>
+          <ul id="reading-results" role="list"></ul>
+          <button id="reading-more" class="reading-more" type="button" hidden>Show more articles</button>
+          <noscript><p>JavaScript is needed to browse the saved reading list. You can still visit the sources listed below.</p></noscript>
         </section>
       </main>
 
       <aside class="sidebar" aria-labelledby="sources-heading">
-        <h2 id="sources-heading">About the Selection</h2>
-        <p>The arXiv lists are ranked by relevance and may overlap. The bioRxiv list shows up to three matches per month from <a href="https://europepmc.org/">Europe PMC</a>, newest months first. The lists refresh daily when their sources are available.</p>
+        <h2 id="sources-heading">About the selection</h2>
+        <p>This automated reading list samples matches from the past 180 days and displays them newest first. It is a discovery tool, not a systematic review or an endorsement.</p>
+        <ul id="reading-sources" class="reading-source-list">
+          <li><a href="https://arxiv.org/">arXiv</a> preprints via <a href="https://datacite.org/">DataCite</a><span id="arxiv-status" class="entry-meta"></span></li>
+          <li><a href="https://www.biorxiv.org/">bioRxiv</a> preprints via <a href="https://europepmc.org/">Europe PMC</a> (systems biology)<span id="biorxiv-status" class="entry-meta"></span></li>
+          <li>Journal articles via <a href="https://www.crossref.org/">Crossref</a><span id="journals-status" class="entry-meta"></span></li>
+        </ul>
+        <p>Sources refresh independently. Preprints may not have been peer reviewed, and some journal articles may require a subscription.</p>
       </aside>
     </div>
   </div>

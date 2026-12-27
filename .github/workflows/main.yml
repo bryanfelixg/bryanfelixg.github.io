@@ -21,8 +21,6 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
-    outputs:
-      artifact-id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -36,20 +34,18 @@ jobs:
         run: |
           python -m pip install -r python/requirements.txt
           python -m unittest discover -s python
-      - name: Refresh arXiv
-        id: arxiv
+      - name: Refresh reading sources
         if: github.event_name != 'push'
-        continue-on-error: true
-        run: python python/arxiv_script.py
-      - name: Refresh bioRxiv
-        id: biorxiv
-        if: github.event_name != 'push'
-        continue-on-error: true
-        run: python python/biorxiv_script.py
+        run: |
+          for source in arxiv biorxiv journals; do
+            if ! python python/refresh_readings.py "$source"; then
+              echo "::warning title=Readings refresh incomplete::$source could not be refreshed. Keeping its last saved snapshot."
+            fi
+          done
       - name: Save changed snapshots
         if: github.event_name != 'push'
         run: |
-          git add -- assets/articles.json assets/biorxiv.json
+          git add -- assets/arxiv-readings.json assets/biorxiv-readings.json assets/journal-readings.json
           if git diff --cached --quiet; then
             echo "Feed snapshots are unchanged."
           else
@@ -62,19 +58,11 @@ jobs:
           mkdir _site
           git archive HEAD assets css dataquality docs global index.html jss notes publications.html pyscript readings.html | tar -x -C _site
       - uses: actions/upload-pages-artifact@v5
-        id: upload
         with:
           path: _site
-      - name: Report refresh failures
-        if: steps.arxiv.outcome == 'failure' || steps.biorxiv.outcome == 'failure'
-        run: |
-          echo "::error::Feed refresh incomplete (arXiv: ${{ steps.arxiv.outcome }}, bioRxiv: ${{ steps.biorxiv.outcome }}). The last saved snapshot is used for each failed source."
-          exit 1
 
   deploy:
     needs: prepare
-    # A failed upstream fetch should not block publishing a valid site artifact.
-    if: ${{ !cancelled() && needs.prepare.outputs.artifact-id != '' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write

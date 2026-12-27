@@ -203,53 +203,57 @@ h3 {
     margin-top: 2rem;
 }
 
-.reading-sources {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.25rem 1rem;
-    margin: 0 0 1.75rem;
-    padding: 0.65rem 1rem;
+.reading-filters:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 0.65rem 1rem;
+    padding: 1rem;
     background: var(--wash);
 }
 
-.reading-sources span {
+.reading-filters label {
     color: var(--heading);
+    font-size: 0.9rem;
     font-weight: 600;
 }
 
-.readings-list + .readings-list {
-    margin-top: 2rem;
+.reading-filters :is(select, input), .reading-more {
+    min-height: 2.5rem;
+    padding: 0.35rem 0.6rem;
+    border: 1px solid var(--muted);
+    border-radius: 0.2rem;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+}
+
+.reading-filters :is(select, input) {
+    display: block;
+    width: 100%;
+    margin-top: 0.2rem;
+}
+
+.reading-status, .reading-source-list {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.reading-source-list {
+    padding-left: 1.2rem;
+}
+
+.reading-source-list li + li {
+    margin-top: 0.5rem;
 }
 
 .reading-citation {
     margin: 0;
 }
 
-.readings-list details {
-    margin-top: 0.4rem;
-    font-size: 0.92rem;
-}
-
-.readings-list summary {
-    width: fit-content;
+.reading-more {
+    margin-top: 0.75rem;
     color: var(--blue);
     cursor: pointer;
-}
-
-.readings-list summary:hover {
-    text-decoration: underline;
-}
-
-.readings-list details p {
-    margin: 0.5rem 0 0;
-    padding-left: 0.85rem;
-    border-left: 2px solid var(--rule);
-}
-
-.readings-list mjx-container[display="true"] {
-    overflow-x: auto;
-    overflow-y: hidden;
 }
 
 footer {

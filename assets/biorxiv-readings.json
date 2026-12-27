@@ -1,0 +1,93 @@
+{
+    "refreshed": "2026-12-27",
+    "articles": [
+        {
+            "doi": "10.64898/2026.12.12.773499",
+            "title": "Gene Regulatory Network Simulations and Benchmarking with GeneSPIDER2",
+            "date": "2026-12-19",
+            "authors": "Sonnhammer ELL.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.12.773499",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.17.774977",
+            "title": "Matroids reveal structural sources of robustness via sparse invariants in general chemical reaction networks",
+            "date": "2026-12-18",
+            "authors": "Mokhtar A, Sridharan H, Araujo R.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.17.774977",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.17.774123",
+            "title": "SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides",
+            "date": "2026-12-18",
+            "authors": "Ravindran R, Andrew M, Mohan VD, Ramanujam DT, SenthilKumar L, Iyer TB, Jayashankar SP, Gopal SS, Stanley AG, Manikandan AK, Subramaniyan T, Kumar S.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.17.774123",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.11.773131",
+            "title": "CD14+ monocytes from a subgroup of patients with post-acute sequelae of COVID-19 exhibit tumor-associated macrophage-like gene expression",
+            "date": "2026-12-18",
+            "authors": "Koo H, Morrow CD.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.11.773131",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.12.773505",
+            "title": "SOX9 upregulation at pre-migratory stages determines invasion/migratory potential in non-malignant and malignant cells",
+            "date": "2026-12-17",
+            "authors": "Thevarajan I, Machado N, Falchetti M, Osuna MF, Sauceda E, Griffin C, Kim B, Briseno S, Lopez AT, Girard L, Wight-Carter M, Gao B, Nadeem U, Minna JD, Lummertz da Rocha E, Osborne JK.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.12.773505",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.14.774082",
+            "title": "Clinical and Functional Significance of N-acetyltransferase 9 in Hepatocellular Carcinoma",
+            "date": "2026-12-16",
+            "authors": "Sun C, JIANG F, Gao C, CHENG T, ZHU W, WAN Y, WANG D, YANG H, HU W, BAO Z.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.14.774082",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.14.773867",
+            "title": "Small-molecule translation initiation inhibitors as chemical probes to study the eIF4E-regulated translatome in BRAF  V600E  melanoma cells",
+            "date": "2026-12-16",
+            "authors": "O’Rourke RL, Valls CF, Klein BJC, Dean ME, Dasgupta A, Clauwaert J, Falzetta A, Nichols J, Prensner JR, Garner AL.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.14.773867",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.13.773678",
+            "title": "An Evolutionary Algorithm for the Discovery and Refinement of Gene Regulatory Networks",
+            "date": "2026-12-16",
+            "authors": "Singh K, Sauro H.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.13.773678",
+            "topics": [
+                "systems-biology"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,698 @@
+{
+    "refreshed": "2026-12-27",
+    "articles": [
+        {
+            "doi": "10.1371/journal.pcbi.1014380",
+            "title": "Data aggregation and mechanistic modeling enable dose-response analysis of SARS-CoV-1 in non-human primates",
+            "date": "2026-12-21",
+            "authors": "Philip C. Lee; Celine E. Snedden; Dylan H. Morris; James O. Lloyd-Smith",
+            "venue": "PLOS Computational Biology",
+            "link": "https://doi.org/10.1371/journal.pcbi.1014380",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.1080/03605302.2026.2769307",
+            "title": "Regularity results for elliptic equations on cones",
+            "date": "2026-12-16",
+            "authors": "Carlo Alberto Antonini; Filomena Pacella; Camilla Chiara Polvara; Luigi Provenzano",
+            "venue": "Communications in Partial Differential Equations",
+            "link": "https://doi.org/10.1080/03605302.2026.2769307",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.54664/bzxh9123",
+            "title": "Problem-Solving-Oriented LLMs for Use in Mathematics Education: A Systematic Review",
+            "date": "2026-12-11",
+            "authors": "Nicoleta Samarescu; Miroslav Galabov",
+            "venue": "Mathematics, Computer Science and Education",
+            "link": "https://doi.org/10.54664/bzxh9123",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.1007/s11858-026-01873-6",
+            "title": "Mathematical engagement beyond performance: written productions, recognition, and gender in mathematics education",
+            "date": "2026-12-10",
+            "authors": "Luiz Carlos Leal Junior; Laerte Silva da Fonseca",
+            "venue": "ZDM – Mathematics Education",
+            "link": "https://doi.org/10.1007/s11858-026-01873-6",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.1080/27690911.2026.2765583",
+            "title": "A class of mathematical models representing motions of the elastic curve having the compressible stress function",
+            "date": "2026-12-08",
+            "authors": "Chiharu Kosugi",
+            "venue": "Applied Mathematics in Science and Engineering",
+            "link": "https://doi.org/10.1080/27690911.2026.2765583",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.1002/jcnd.70005",
+            "title": "Adaptive Synchronization and Computational Analysis of Knotted Trajectories in Nonlinear Dynamical Systems",
+            "date": "2026-12-07",
+            "authors": "Daniel Enrique Rivas Cisneros",
+            "venue": "Journal of Computational and Nonlinear Dynamics",
+            "link": "https://doi.org/10.1002/jcnd.70005",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.58496/bjml/2026/021",
+            "title": "Auditable Temporal Machine Learning for Severe Mortgage Delinquency Prediction Using Freddie Mac Loan Histories",
+            "date": "2026-12-05",
+            "authors": "Dony Sultan Syarifudin; Liliana Inggrit Wijaya; Zunairoh Zunairoh",
+            "venue": "Babylonian Journal of Machine Learning",
+            "link": "https://doi.org/10.58496/bjml/2026/021",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.1007/s11858-026-01865-6",
+            "title": "Research on and with problem posing in mathematics education: a scoping review of quantitative studies",
+            "date": "2026-12-04",
+            "authors": "Carlos Segura; Janina Krawitz; Roza Leikin",
+            "venue": "ZDM – Mathematics Education",
+            "link": "https://doi.org/10.1007/s11858-026-01865-6",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.1007/s11858-026-01863-8",
+            "title": "Mathematics homework time, achievement, and the mediation of mathematics anxiety: a gender multi-group analysis",
+            "date": "2026-12-03",
+            "authors": "Xin Chen; Xiaoli Lu",
+            "venue": "ZDM – Mathematics Education",
+            "link": "https://doi.org/10.1007/s11858-026-01863-8",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.1080/03605302.2026.2756382",
+            "title": "Global Hölder solvability of linear and quasilinear poisson equations",
+            "date": "2026-12-02",
+            "authors": "Takanobu Hara",
+            "venue": "Communications in Partial Differential Equations",
+            "link": "https://doi.org/10.1080/03605302.2026.2756382",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.3389/fsysb.2026.2025811",
+            "title": "When everyone can build a model: mechanistic inference in the age of AI",
+            "date": "2026-11-30",
+            "authors": "Marvin van Aalst; Adèle H. Ribeiro; Anna Matuszyńska",
+            "venue": "Frontiers in Systems Biology",
+            "link": "https://doi.org/10.3389/fsysb.2026.2025811",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.1080/14689367.2026.2769856",
+            "title": "Strict cubical horseshoes and all-tail full complexity in non-autonomous dynamics",
+            "date": "2026-11-30",
+            "authors": "Yitzchak Shmalo",
+            "venue": "Dynamical Systems",
+            "link": "https://doi.org/10.1080/14689367.2026.2769856",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.1038/s44320-026-00257-y",
+            "title": "Mechanistic pathway modeling reveals how IL-10 generates pleiotropic immune responses",
+            "date": "2026-11-23",
+            "authors": "Quim Martí-Baena; Carolina Segura-Morales; Jordi Garcia-Ojalvo; Luis Serrano",
+            "venue": "Molecular Systems Biology",
+            "link": "https://doi.org/10.1038/s44320-026-00257-y",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.1007/s12591-026-00757-1",
+            "title": "Dynamics and Semi Cycles of a Higher Order Nonlinear Difference Equation",
+            "date": "2026-11-23",
+            "authors": "Salam Shrateh; Mohammad Saleh",
+            "venue": "Differential Equations and Dynamical Systems",
+            "link": "https://doi.org/10.1007/s12591-026-00757-1",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.1080/14794802.2026.2744940",
+            "title": "The marketisation of mathematics education in Ireland: insights on the prevalence and characteristics of private tuition",
+            "date": "2026-11-19",
+            "authors": "Niamh O'Meara; Mark Prendergast",
+            "venue": "Research in Mathematics Education",
+            "link": "https://doi.org/10.1080/14794802.2026.2744940",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.1371/journal.pcbi.1013847",
+            "title": "Radiopharmaceutical therapy for metastatic prostate cancer: Insights from mechanistic modeling and in silico trials",
+            "date": "2026-11-18",
+            "authors": "Matteo Italia; Silvia Bordel-Vozmediano; José García Otero; Gabriel F. Calvo; Víctor M. Pérez-García",
+            "venue": "PLOS Computational Biology",
+            "link": "https://doi.org/10.1371/journal.pcbi.1013847",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.54254/2755-2721/2026.ld39094",
+            "title": "Warehouse Mobile Manipulation with Large Language Models and Foundation Models",
+            "date": "2026-11-17",
+            "authors": "Zhaoqi Chen",
+            "venue": "Applied and Computational Engineering",
+            "link": "https://doi.org/10.54254/2755-2721/2026.ld39094",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.1177/27527263261506187",
+            "title": "Linking Mathematical Inquiry With Socio-Ecological Phenomena in Mathematics Teacher Education",
+            "date": "2026-11-16",
+            "authors": "Despina Potari; Chrissavgi Triantafillou; Giorgos Psycharis",
+            "venue": "Asian Journal for Mathematics Education",
+            "link": "https://doi.org/10.1177/27527263261506187",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.55640/ijidml-v03i11-01",
+            "title": "Enhancing Cloud Resource Management Through Machine Learning-Based Utilization Prediction",
+            "date": "2026-11-11",
+            "authors": "Vivek Sharma",
+            "venue": "International Journal of Intelligent Data and Machine Learning",
+            "link": "https://doi.org/10.55640/ijidml-v03i11-01",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.3390/ai7110461",
+            "title": "Reinforcement Learning Control of Nonlinear Dynamical Systems: A Dynamics-Oriented Scoping Review",
+            "date": "2026-11-04",
+            "authors": "Yanting Gu; Haoke Hou; Aixuan Shi; Haohan Ding",
+            "venue": "AI",
+            "link": "https://doi.org/10.3390/ai7110461",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.26541/ijaamm.2026.140204",
+            "title": "Mathematical analysis of bias propagation in machine learning algorithms",
+            "date": "2026-10-30",
+            "authors": "Kaarina Nakale; Philipus Nangolo",
+            "venue": "International Journal of Advances in Applied Mathematics and Mechanics",
+            "link": "https://doi.org/10.26541/ijaamm.2026.140204",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.1007/s11071-026-13123-1",
+            "title": "A multiplex weighted heterogeneous recurrence network framework for state-dependent cross-subsystem interaction analysis in nonlinear dynamical systems",
+            "date": "2026-10-30",
+            "authors": "Ziyi Xu; Cheng-Bang Chen",
+            "venue": "Nonlinear Dynamics",
+            "link": "https://doi.org/10.1007/s11071-026-13123-1",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.1140/epjp/s13360-026-08484-w",
+            "title": "Learning the nonlinear soliton dynamics of microtubules with physics-informed neural networks and neural operators",
+            "date": "2026-10-29",
+            "authors": "Mohammad Akram; Umar Ishtiaq; Ioan-Lucian Popa",
+            "venue": "The European Physical Journal Plus",
+            "link": "https://doi.org/10.1140/epjp/s13360-026-08484-w",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.1007/s44584-026-00008-7",
+            "title": "Vision-language models and visual foundation models in neurosurgery",
+            "date": "2026-10-21",
+            "authors": "Godswill Uzoechina; Treasure Osajiuba; Elochukwu Marvellous",
+            "venue": "Discover Computer Vision",
+            "link": "https://doi.org/10.1007/s44584-026-00008-7",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.5890/jand.2025.06.007.r1",
+            "title": "Retraction: Synchronization of Chaotic and Hyperchaotic Nonlinear Dynamical Systems and Their Numerous Applications: A Review",
+            "date": "2026-10-17",
+            "authors": "Editor, Journal of Applied Nonlinear Dynamics",
+            "venue": "Journal of Applied Nonlinear Dynamics",
+            "link": "https://doi.org/10.5890/jand.2025.06.007.r1",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.1007/s40314-026-03938-4",
+            "title": "Modeling the interaction between labor and capital: a mathematical analysis of seasonality and periodicity",
+            "date": "2026-10-15",
+            "authors": "N. Ureña; A. M. Vargas",
+            "venue": "Computational and Applied Mathematics",
+            "link": "https://doi.org/10.1007/s40314-026-03938-4",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.3389/flang.2026.1953328",
+            "title": "Do large language models keep the hedge? Uncertainty preservation when large language models summarize aviation and maritime incident reports",
+            "date": "2026-10-12",
+            "authors": "Simon Baradziej",
+            "venue": "Frontiers in Language Sciences",
+            "link": "https://doi.org/10.3389/flang.2026.1953328",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.1002/num.70150",
+            "title": "Geometry‐Aware Transferable Neural Networks for Solving Partial Differential Equations on Surfaces",
+            "date": "2026-10-12",
+            "authors": "Tao Cheng; Junqing Jia; Lili Ju; Xiaoping Zhang",
+            "venue": "Numerical Methods for Partial Differential Equations",
+            "link": "https://doi.org/10.1002/num.70150",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.3390/math14203689",
+            "title": "Learning Memory Operators with Physics-Informed Neural Networks: State Recovery, Kernel Reconstruction, and Parameter Identifiability",
+            "date": "2026-10-11",
+            "authors": "José Alberto Rodrigues",
+            "venue": "Mathematics",
+            "link": "https://doi.org/10.3390/math14203689",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.1371/journal.pcbi.1014838",
+            "title": "CardamomOT: A mechanistic optimal transport-based framework for gene regulatory network inference, trajectory reconstruction and generative modeling",
+            "date": "2026-10-06",
+            "authors": "Yann Maugé; Elias Ventre",
+            "venue": "PLOS Computational Biology",
+            "link": "https://doi.org/10.1371/journal.pcbi.1014838",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.24321/3117.4809.202635",
+            "title": "Comparative Analysis of Machine Learning and Deep Learning Techniques for Phishing Website Detection",
+            "date": "2026-10-01",
+            "authors": "Tushar Wagh",
+            "venue": "International Journal of Advanced Research in Artificial Intelligence and Machine Learning Reviews",
+            "link": "https://doi.org/10.24321/3117.4809.202635",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.1063/5.0322730",
+            "title": "Modeling sessile drop interfaces using physics-informed neural networks",
+            "date": "2026-10-01",
+            "authors": "Hogan Choi; Leyun Feng; Wonjae Choi; Kyoo-Chul Park",
+            "venue": "APL Machine Learning",
+            "link": "https://doi.org/10.1063/5.0322730",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.1038/s41524-026-02344-y",
+            "title": "Antiferroelectric phase-field simulations via scale-invariant physics-informed neural operators",
+            "date": "2026-10-01",
+            "authors": "Dilshod Durdiev; Bai-Xiang Xu",
+            "venue": "npj Computational Materials",
+            "link": "https://doi.org/10.1038/s41524-026-02344-y",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.62762/jnda.2026.507142",
+            "title": "Fixed-Time Stabilization for a Class of Dynamical Systems and Its Application to a Chaotic System",
+            "date": "2026-09-28",
+            "authors": "Jing Han; Yanzhe Fan; Jiawen Huang",
+            "venue": "Journal of Nonlinear Dynamics and Applications",
+            "link": "https://doi.org/10.62762/jnda.2026.507142",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.11648/j.ajam.20261405.17",
+            "title": "Mathematical Model Analysis of Marriage Divorce Incorporating Counselling and Medical Attention",
+            "date": "2026-09-27",
+            "authors": "Felicien Habiyaremye",
+            "venue": "American Journal of Applied Mathematics",
+            "link": "https://doi.org/10.11648/j.ajam.20261405.17",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.1097/jp9.0000000000000280",
+            "title": "Large language and multimodal foundation models in endoscopic retrograde cholangiopancreatography",
+            "date": "2026-09-24",
+            "authors": "Ahmed Abdallah Salman",
+            "venue": "Journal of Pancreatology",
+            "link": "https://doi.org/10.1097/jp9.0000000000000280",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.24072/pci.statml.100138",
+            "title": "Recommendation of: On Nonparanormal Likelihoods. Round#3",
+            "date": "2026-09-21",
+            "authors": "",
+            "venue": "Peer Community in Statistics and Machine Learning",
+            "link": "https://doi.org/10.24072/pci.statml.100138",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.1029/2026jh001463",
+            "title": "How Much Physics Should a Neural Network Know? Thermodynamics‐Informed Neural Networks for Rock Constitutive Modeling With Epistemic Uncertainty",
+            "date": "2026-09-18",
+            "authors": "Kangan Li; Tushar Mittal; Benjamin K. Holtzman; Seth Saltiel",
+            "venue": "Journal of Geophysical Research: Machine Learning and Computation",
+            "link": "https://doi.org/10.1029/2026jh001463",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.55640/ijidml-v03i09-01",
+            "title": "Prediction of Heart Disease Using Ensemble Machine Learning Techniques",
+            "date": "2026-09-16",
+            "authors": "Mr. Madhav Sharma",
+            "venue": "International Journal of Intelligent Data and Machine Learning",
+            "link": "https://doi.org/10.55640/ijidml-v03i09-01",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.46690/ager.2026.10.02",
+            "title": "Large language models and foundation models in oil and gas exploration and development",
+            "date": "2026-09-14",
+            "authors": "Zhangxing Chen; Yalong Li; Ruichen Ding; Benjieming Liu; Mohammadali Ahmadi; Wei Xiong",
+            "venue": "Advances in Geo-Energy Research",
+            "link": "https://doi.org/10.46690/ager.2026.10.02",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.3390/biomedinformatics6050073",
+            "title": "Early Detection of Transcriptomic State-Transition Dynamics in Cancer Through Nonlinear Dynamical Systems Analysis",
+            "date": "2026-09-14",
+            "authors": "Hamid Ismail; Ahmad Harb; Basem William; Marwan Bikdash",
+            "venue": "BioMedInformatics",
+            "link": "https://doi.org/10.3390/biomedinformatics6050073",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.3390/computation14090215",
+            "title": "From 2D Vision–Language Models to Volumetric Medical AI: Large Language Models and Foundation Models for 3D Medical Imaging",
+            "date": "2026-09-13",
+            "authors": "Roni Ramon-Gonen; Haya Engelstein",
+            "venue": "Computation",
+            "link": "https://doi.org/10.3390/computation14090215",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.1007/s42985-026-00403-z",
+            "title": "Localization coefficients of functions with applications in partial differential equations",
+            "date": "2026-09-12",
+            "authors": "Mirza Karamehmedović; Faouzi Triki",
+            "venue": "Partial Differential Equations and Applications",
+            "link": "https://doi.org/10.1007/s42985-026-00403-z",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.66857/mrc1-f63e",
+            "title": "Restoration of Intestinal Barrier Function via Dietary Amino Acid Supplementation: A Systems Biology Modeling Approach\n\t\t\t\t\t\t\t| Multidisciplinary Research in Computing Information Systems",
+            "date": "2026-09-10",
+            "authors": "Author Contributor",
+            "venue": "Scholarly Journal",
+            "link": "https://doi.org/10.66857/mrc1-f63e",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.1007/s12046-026-03303-5",
+            "title": "Free vibration behavior of curved laminated composite and sandwich beams using hybridized physics-informed artificial neural network-support vector machine learning algorithm",
+            "date": "2026-09-07",
+            "authors": "Ashish; S Anbukumar",
+            "venue": "Sādhanā",
+            "link": "https://doi.org/10.1007/s12046-026-03303-5",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.1063/5.0344622",
+            "title": "Collocation geometry creates structural blind spots in physics-informed neural networks",
+            "date": "2026-09-01",
+            "authors": "Eliezer Keinan; Elishai Ezra Tsur",
+            "venue": "APL Machine Learning",
+            "link": "https://doi.org/10.1063/5.0344622",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.24072/pci.statml.100138.d2",
+            "title": "Decision Revise: On Nonparanormal Likelihoods. Round#2",
+            "date": "2026-08-27",
+            "authors": "",
+            "venue": "Peer Community in Statistics and Machine Learning",
+            "link": "https://doi.org/10.24072/pci.statml.100138.d2",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.1002/num.70139",
+            "title": "Finite Expression Method With TranNet‐Based Function Learning for High‐Dimensional Partial Differential Equations",
+            "date": "2026-08-21",
+            "authors": "Phuoc‐Toan Huynh; Feng Bao; Haizhao Yang; Ahmed Zytoon",
+            "venue": "Numerical Methods for Partial Differential Equations",
+            "link": "https://doi.org/10.1002/num.70139",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.55640/ijdsml-06-02-04",
+            "title": "Machine Learning-Driven Test Automation for Continuous Software Quality Engineering",
+            "date": "2026-08-18",
+            "authors": "Chinedu Okafor",
+            "venue": "International journal of data science and machine learning",
+            "link": "https://doi.org/10.55640/ijdsml-06-02-04",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.25258/ijddt.16.76s.30",
+            "title": "Explainable Federated Multimodal Foundation Intelligence Framework Integrating CrossModal Vision Transformers, Vision-Language Models, Self-Supervised Learning, and Clinical Large Language Models for Trustworthy Medical Diagnosis",
+            "date": "2026-08-17",
+            "authors": "Burra Ramanuja Srinivas; Bhavana Jamalpur; Raghavendra Rao Ankam",
+            "venue": "International Journal of Drug Delivery Technology",
+            "link": "https://doi.org/10.25258/ijddt.16.76s.30",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.1093/jopedu/qhag039",
+            "title": "Correction to: Euphemia Haynes’ philosophy of mathematics and mathematics education",
+            "date": "2026-08-13",
+            "authors": "",
+            "venue": "Journal of Philosophy of Education",
+            "link": "https://doi.org/10.1093/jopedu/qhag039",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.1002/num.70108",
+            "title": "Issue Information",
+            "date": "2026-08-06",
+            "authors": "",
+            "venue": "Numerical Methods for Partial Differential Equations",
+            "link": "https://doi.org/10.1002/num.70108",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.1007/s11831-026-10754-w",
+            "title": "Physics-Informed Digital Twins in Computational Engineering: a PRISMA-ScR Review of Physics-Informed Learning, Neural Operators, Uncertainty Quantification, Real-Time Updating, and Deployment Readiness",
+            "date": "2026-08-04",
+            "authors": "Shimon Fridkin",
+            "venue": "Archives of Computational Methods in Engineering",
+            "link": "https://doi.org/10.1007/s11831-026-10754-w",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.1080/03605302.2026.2720214",
+            "title": "On finite-energy solutions of Kazdan-Warner type equations on the lattice graph",
+            "date": "2026-08-03",
+            "authors": "Huyuan Chen; Bobo Hua",
+            "venue": "Communications in Partial Differential Equations",
+            "link": "https://doi.org/10.1080/03605302.2026.2720214",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.56557/ajpam/2026/v8i1297",
+            "title": "Stability Analysis of a Mathematical Model for COVID-19 with Waning of Immunity and Reinfection",
+            "date": "2026-08-01",
+            "authors": "Nandwa Khayo Geofrey",
+            "venue": "Asian Journal of Pure and Applied Mathematics",
+            "link": "https://doi.org/10.56557/ajpam/2026/v8i1297",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.5540/tcam.2026.027.e01918",
+            "title": "Mathematical analysis of a Mateo-Delgado model for cigar-shaped Bose-Einstein condensates",
+            "date": "2026-07-31",
+            "authors": "R. Cipolatti; Y. M. Lira; G. Saisse",
+            "venue": "Trends in Computational and Applied Mathematics",
+            "link": "https://doi.org/10.5540/tcam.2026.027.e01918",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.11648/j.ijtam.20261203.11",
+            "title": "Mathematical Modelling and Analysis of Yarn Breakage Rates in Spinning Processes",
+            "date": "2026-07-22",
+            "authors": "Sujai Balasubramanian",
+            "venue": "International Journal of Theoretical and Applied Mathematics",
+            "link": "https://doi.org/10.11648/j.ijtam.20261203.11",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.1002/psp4.70301",
+            "title": "Application of Population‐Based Meta‐Heuristic Algorithms for Robust Initialization in Mechanistic Pharmacometric Modeling",
+            "date": "2026-07-20",
+            "authors": "Dongjin Lee; Chih‐Wei Lin",
+            "venue": "CPT: Pharmacometrics & Systems Pharmacology",
+            "link": "https://doi.org/10.1002/psp4.70301",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.24072/pci.statml.100105",
+            "title": "Recommendation of: Epigenetic profile drives accurate survival prediction in breast cancer via a multi-omics machine learning model. Round#2",
+            "date": "2026-07-17",
+            "authors": "",
+            "venue": "Peer Community in Statistics and Machine Learning",
+            "link": "https://doi.org/10.24072/pci.statml.100105",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.1080/14794802.2026.2691839",
+            "title": "Capturing pedagogical intentions in primary mathematics: an analysis of classroom dialogue",
+            "date": "2026-07-09",
+            "authors": "Lisa O'Keeffe",
+            "venue": "Research in Mathematics Education",
+            "link": "https://doi.org/10.1080/14794802.2026.2691839",
+            "topics": [
+                "math-education"
+            ]
+        },
+        {
+            "doi": "10.3389/fsysb.2026.1835804",
+            "title": "The Remission Therapy Inquiry-Based Research Model (RIRM): a conceptual framework for mechanistic hypothesis generation",
+            "date": "2026-07-08",
+            "authors": "Pichit Suvanprakorn; Krit Pongpirul",
+            "venue": "Frontiers in Systems Biology",
+            "link": "https://doi.org/10.3389/fsysb.2026.1835804",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.21275/sr26726161252",
+            "title": "Comparative Study of Open-Source Large Language Models",
+            "date": "2026-07-01",
+            "authors": "Pinak Tiwari",
+            "venue": "International Journal of Science and Research (IJSR)",
+            "link": "https://doi.org/10.21275/sr26726161252",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.18576/amis/200407",
+            "title": "Mathematical Analysis of Boiler Slag in Hot Mixed Asphalt for Road Construction Materials",
+            "date": "2026-07-01",
+            "authors": "",
+            "venue": "Applied Mathematics & Information Sciences",
+            "link": "https://doi.org/10.18576/amis/200407",
+            "topics": [
+                "mathematics"
+            ]
+        }
+    ]
+}
