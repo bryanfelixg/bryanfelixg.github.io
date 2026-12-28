@@ -1,5 +1,5 @@
 {
-    "refreshed": "2026-12-27",
+    "refreshed": "2026-12-28",
     "articles": [
         {
             "doi": "10.1371/journal.pcbi.1014380",
@@ -365,6 +365,17 @@
             ]
         },
         {
+            "doi": "10.1002/num.70109",
+            "title": "Issue Information",
+            "date": "2026-09-30",
+            "authors": "",
+            "venue": "Numerical Methods for Partial Differential Equations",
+            "link": "https://doi.org/10.1002/num.70109",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
             "doi": "10.62762/jnda.2026.507142",
             "title": "Fixed-Time Stabilization for a Class of Dynamical Systems and Its Application to a Chaotic System",
             "date": "2026-09-28",
@@ -417,6 +428,17 @@
             "link": "https://doi.org/10.1029/2026jh001463",
             "topics": [
                 "piml"
+            ]
+        },
+        {
+            "doi": "10.56557/ajpam/2026/v8i1307",
+            "title": "Mathematical Analysis of a Tuberculosis Transmission Model with Vaccination and Treatment",
+            "date": "2026-09-16",
+            "authors": "Agbo Isaac Edoka; Ogbaji Eka; Olopade Isaac Adesola; Okwoli Christian",
+            "venue": "Asian Journal of Pure and Applied Mathematics",
+            "link": "https://doi.org/10.56557/ajpam/2026/v8i1307",
+            "topics": [
+                "mathematics"
             ]
         },
         {
@@ -483,6 +505,17 @@
             "link": "https://doi.org/10.66857/mrc1-f63e",
             "topics": [
                 "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.4274/dir.2026.264307",
+            "title": "From computational requirements to environmental reporting: a proportionate extension to the reporting checklist for foundation and large language models (REFINE)",
+            "date": "2026-09-07",
+            "authors": "Minahil Shahid",
+            "venue": "Diagnostic and Interventional Radiology",
+            "link": "https://doi.org/10.4274/dir.2026.264307",
+            "topics": [
+                "foundation-models"
             ]
         },
         {
@@ -560,17 +593,6 @@
             "link": "https://doi.org/10.1093/jopedu/qhag039",
             "topics": [
                 "math-education"
-            ]
-        },
-        {
-            "doi": "10.1002/num.70108",
-            "title": "Issue Information",
-            "date": "2026-08-06",
-            "authors": "",
-            "venue": "Numerical Methods for Partial Differential Equations",
-            "link": "https://doi.org/10.1002/num.70108",
-            "topics": [
-                "pde"
             ]
         },
         {
@@ -670,28 +692,6 @@
             "link": "https://doi.org/10.3389/fsysb.2026.1835804",
             "topics": [
                 "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.21275/sr26726161252",
-            "title": "Comparative Study of Open-Source Large Language Models",
-            "date": "2026-07-01",
-            "authors": "Pinak Tiwari",
-            "venue": "International Journal of Science and Research (IJSR)",
-            "link": "https://doi.org/10.21275/sr26726161252",
-            "topics": [
-                "foundation-models"
-            ]
-        },
-        {
-            "doi": "10.18576/amis/200407",
-            "title": "Mathematical Analysis of Boiler Slag in Hot Mixed Asphalt for Road Construction Materials",
-            "date": "2026-07-01",
-            "authors": "",
-            "venue": "Applied Mathematics & Information Sciences",
-            "link": "https://doi.org/10.18576/amis/200407",
-            "topics": [
-                "mathematics"
             ]
         }
     ]
