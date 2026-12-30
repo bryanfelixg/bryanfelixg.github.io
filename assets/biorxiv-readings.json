@@ -1,6 +1,39 @@
 {
-    "refreshed": "2026-12-29",
+    "refreshed": "2026-12-30",
     "articles": [
+        {
+            "doi": "10.64898/2026.12.15.772956",
+            "title": "Efficient exact stochastic simulation of large biochemical networks and rule-based models on CPUs and GPUs",
+            "date": "2026-12-23",
+            "authors": "Danko RP, Kutuva AR, Faeder JR.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.15.772956",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.19.775482",
+            "title": "Regulation of RhoA Dynamics at the Lamellipodia by ARHGAP29/Rap2 Complex During Cell Migration",
+            "date": "2026-12-22",
+            "authors": "Neumann A, Sampath R, Menjivar D, Prekeris R.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.19.775482",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.19.775237",
+            "title": "Predictable perturbations have good neighbors",
+            "date": "2026-12-22",
+            "authors": "Presman S, Jones BC, Platig J.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.19.775237",
+            "topics": [
+                "systems-biology"
+            ]
+        },
         {
             "doi": "10.64898/2026.12.12.773499",
             "title": "Gene Regulatory Network Simulations and Benchmarking with GeneSPIDER2",
@@ -52,39 +85,6 @@
             "authors": "Thevarajan I, Machado N, Falchetti M, Osuna MF, Sauceda E, Griffin C, Kim B, Briseno S, Lopez AT, Girard L, Wight-Carter M, Gao B, Nadeem U, Minna JD, Lummertz da Rocha E, Osborne JK.",
             "venue": "bioRxiv",
             "link": "https://doi.org/10.64898/2026.12.12.773505",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.14.774082",
-            "title": "Clinical and Functional Significance of N-acetyltransferase 9 in Hepatocellular Carcinoma",
-            "date": "2026-12-16",
-            "authors": "Sun C, JIANG F, Gao C, CHENG T, ZHU W, WAN Y, WANG D, YANG H, HU W, BAO Z.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.14.774082",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.14.773867",
-            "title": "Small-molecule translation initiation inhibitors as chemical probes to study the eIF4E-regulated translatome in BRAF  V600E  melanoma cells",
-            "date": "2026-12-16",
-            "authors": "O’Rourke RL, Valls CF, Klein BJC, Dean ME, Dasgupta A, Clauwaert J, Falzetta A, Nichols J, Prensner JR, Garner AL.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.14.773867",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.13.773678",
-            "title": "An Evolutionary Algorithm for the Discovery and Refinement of Gene Regulatory Networks",
-            "date": "2026-12-16",
-            "authors": "Singh K, Sauro H.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.13.773678",
             "topics": [
                 "systems-biology"
             ]
