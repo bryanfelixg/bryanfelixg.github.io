@@ -1,5 +1,5 @@
 {
-    "refreshed": "2026-12-30",
+    "refreshed": "2026-12-31",
     "articles": [
         {
             "doi": "10.1371/journal.pcbi.1014380",
@@ -255,12 +255,12 @@
             ]
         },
         {
-            "doi": "10.1007/s44584-026-00008-7",
-            "title": "Vision-language models and visual foundation models in neurosurgery",
-            "date": "2026-10-21",
-            "authors": "Godswill Uzoechina; Treasure Osajiuba; Elochukwu Marvellous",
-            "venue": "Discover Computer Vision",
-            "link": "https://doi.org/10.1007/s44584-026-00008-7",
+            "doi": "10.70774/ijist.v5i1.30",
+            "title": "Foundation models and vision–language models in medical imaging: a critical review of models, evidence and clinical",
+            "date": "2026-10-25",
+            "authors": "Faisal Islam; Nazia Nuzhat",
+            "venue": "International Journal of Imminent Science & Technology",
+            "link": "https://doi.org/10.70774/ijist.v5i1.30",
             "topics": [
                 "foundation-models"
             ]
@@ -453,17 +453,6 @@
             ]
         },
         {
-            "doi": "10.46690/ager.2026.10.02",
-            "title": "Large language models and foundation models in oil and gas exploration and development",
-            "date": "2026-09-14",
-            "authors": "Zhangxing Chen; Yalong Li; Ruichen Ding; Benjieming Liu; Mohammadali Ahmadi; Wei Xiong",
-            "venue": "Advances in Geo-Energy Research",
-            "link": "https://doi.org/10.46690/ager.2026.10.02",
-            "topics": [
-                "foundation-models"
-            ]
-        },
-        {
             "doi": "10.3390/biomedinformatics6050073",
             "title": "Early Detection of Transcriptomic State-Transition Dynamics in Cancer Through Nonlinear Dynamical Systems Analysis",
             "date": "2026-09-14",
@@ -505,6 +494,17 @@
             "link": "https://doi.org/10.66857/mrc1-f63e",
             "topics": [
                 "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.4274/dir.2026.264329",
+            "title": "Reply: Environmental impact reporting in the reporting checklist for foundation and large language models (REFINE): considerations for future updates",
+            "date": "2026-09-07",
+            "authors": "Ismail Mese; Tugba Akinci D’Antonoli; Burak Kocak",
+            "venue": "Diagnostic and Interventional Radiology",
+            "link": "https://doi.org/10.4274/dir.2026.264329",
+            "topics": [
+                "foundation-models"
             ]
         },
         {

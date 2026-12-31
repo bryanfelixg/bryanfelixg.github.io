@@ -1,6 +1,61 @@
 {
-    "refreshed": "2026-12-30",
+    "refreshed": "2026-12-31",
     "articles": [
+        {
+            "doi": "10.64898/2026.12.26.776785",
+            "title": "Spatially Controlled Stem Cell Differentiation in 3D-Printed Scaffolds for Osteochondral Tissue Engineering",
+            "date": "2026-12-30",
+            "authors": "Truong H, Urciuoli A, Santillan A, Liaw C, Guvendiren M.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.26.776785",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.25.776815",
+            "title": "Muscle-derived IGFBP3 couples skeletal muscle oxygen sensing to endothelial VEGFR2 signaling and capillarization",
+            "date": "2026-12-30",
+            "authors": "Shin J, Hong S, Jovin D, Jeon B, Choi SY, Law ML, Park JY.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.25.776815",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.18.775311",
+            "title": "An open-source, low-cost instrument for real-time impedance-based cell migration assays",
+            "date": "2026-12-30",
+            "authors": "Rabelo GVR, Takaya R, Fontes W.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.18.775311",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.16.774626",
+            "title": "Predictive analysis of lysate-based cell-free metabolism enabled by automated construction of mechanistic kinetic models",
+            "date": "2026-12-23",
+            "authors": "Cook M, Alba Burbano D, Cardiff R, Heydarabadipour A, Sauro H, Carothers JM.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.16.774626",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.16.774381",
+            "title": "DynaVista: stochastic modeling of discrete dynamical systems in Python",
+            "date": "2026-12-23",
+            "authors": "Plaugher D.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.16.774381",
+            "topics": [
+                "systems-biology"
+            ]
+        },
         {
             "doi": "10.64898/2026.12.15.772956",
             "title": "Efficient exact stochastic simulation of large biochemical networks and rule-based models on CPUs and GPUs",
@@ -30,61 +85,6 @@
             "authors": "Presman S, Jones BC, Platig J.",
             "venue": "bioRxiv",
             "link": "https://doi.org/10.64898/2026.12.19.775237",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.12.773499",
-            "title": "Gene Regulatory Network Simulations and Benchmarking with GeneSPIDER2",
-            "date": "2026-12-19",
-            "authors": "Sonnhammer ELL.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.12.773499",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.17.774977",
-            "title": "Matroids reveal structural sources of robustness via sparse invariants in general chemical reaction networks",
-            "date": "2026-12-18",
-            "authors": "Mokhtar A, Sridharan H, Araujo R.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.17.774977",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.17.774123",
-            "title": "SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides",
-            "date": "2026-12-18",
-            "authors": "Ravindran R, Andrew M, Mohan VD, Ramanujam DT, SenthilKumar L, Iyer TB, Jayashankar SP, Gopal SS, Stanley AG, Manikandan AK, Subramaniyan T, Kumar S.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.17.774123",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.11.773131",
-            "title": "CD14+ monocytes from a subgroup of patients with post-acute sequelae of COVID-19 exhibit tumor-associated macrophage-like gene expression",
-            "date": "2026-12-18",
-            "authors": "Koo H, Morrow CD.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.11.773131",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.12.773505",
-            "title": "SOX9 upregulation at pre-migratory stages determines invasion/migratory potential in non-malignant and malignant cells",
-            "date": "2026-12-17",
-            "authors": "Thevarajan I, Machado N, Falchetti M, Osuna MF, Sauceda E, Griffin C, Kim B, Briseno S, Lopez AT, Girard L, Wight-Carter M, Gao B, Nadeem U, Minna JD, Lummertz da Rocha E, Osborne JK.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.12.773505",
             "topics": [
                 "systems-biology"
             ]
