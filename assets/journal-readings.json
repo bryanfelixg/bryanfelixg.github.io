@@ -1,6 +1,17 @@
 {
-    "refreshed": "2026-12-31",
+    "refreshed": "2027-01-01",
     "articles": [
+        {
+            "doi": "10.62298/advmath.63",
+            "title": "Sensitivity Analysis of a Mathematical Model of Transmission and Control of Tuberculosis Disease",
+            "date": "2026-12-31",
+            "authors": "Oghenerukvwe U. Egborge; James A. Akingbade; Adebayo A. Aderogba; Babatunde S. Ogundare",
+            "venue": "Advances in Analysis and Applied Mathematics",
+            "link": "https://doi.org/10.62298/advmath.63",
+            "topics": [
+                "mathematics"
+            ]
+        },
         {
             "doi": "10.1371/journal.pcbi.1014380",
             "title": "Data aggregation and mechanistic modeling enable dose-response analysis of SARS-CoV-1 in non-human primates",
@@ -255,12 +266,12 @@
             ]
         },
         {
-            "doi": "10.70774/ijist.v5i1.30",
-            "title": "Foundation models and vision–language models in medical imaging: a critical review of models, evidence and clinical",
-            "date": "2026-10-25",
-            "authors": "Faisal Islam; Nazia Nuzhat",
-            "venue": "International Journal of Imminent Science & Technology",
-            "link": "https://doi.org/10.70774/ijist.v5i1.30",
+            "doi": "10.1007/s44584-026-00008-7",
+            "title": "Vision-language models and visual foundation models in neurosurgery",
+            "date": "2026-10-21",
+            "authors": "Godswill Uzoechina; Treasure Osajiuba; Elochukwu Marvellous",
+            "venue": "Discover Computer Vision",
+            "link": "https://doi.org/10.1007/s44584-026-00008-7",
             "topics": [
                 "foundation-models"
             ]
@@ -431,17 +442,6 @@
             ]
         },
         {
-            "doi": "10.56557/ajpam/2026/v8i1307",
-            "title": "Mathematical Analysis of a Tuberculosis Transmission Model with Vaccination and Treatment",
-            "date": "2026-09-16",
-            "authors": "Agbo Isaac Edoka; Ogbaji Eka; Olopade Isaac Adesola; Okwoli Christian",
-            "venue": "Asian Journal of Pure and Applied Mathematics",
-            "link": "https://doi.org/10.56557/ajpam/2026/v8i1307",
-            "topics": [
-                "mathematics"
-            ]
-        },
-        {
             "doi": "10.55640/ijidml-v03i09-01",
             "title": "Prediction of Heart Disease Using Ensemble Machine Learning Techniques",
             "date": "2026-09-16",
@@ -450,6 +450,17 @@
             "link": "https://doi.org/10.55640/ijidml-v03i09-01",
             "topics": [
                 "ml"
+            ]
+        },
+        {
+            "doi": "10.46690/ager.2026.10.02",
+            "title": "Large language models and foundation models in oil and gas exploration and development",
+            "date": "2026-09-14",
+            "authors": "Zhangxing Chen; Yalong Li; Ruichen Ding; Benjieming Liu; Mohammadali Ahmadi; Wei Xiong",
+            "venue": "Advances in Geo-Energy Research",
+            "link": "https://doi.org/10.46690/ager.2026.10.02",
+            "topics": [
+                "foundation-models"
             ]
         },
         {
@@ -494,17 +505,6 @@
             "link": "https://doi.org/10.66857/mrc1-f63e",
             "topics": [
                 "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.4274/dir.2026.264329",
-            "title": "Reply: Environmental impact reporting in the reporting checklist for foundation and large language models (REFINE): considerations for future updates",
-            "date": "2026-09-07",
-            "authors": "Ismail Mese; Tugba Akinci D’Antonoli; Burak Kocak",
-            "venue": "Diagnostic and Interventional Radiology",
-            "link": "https://doi.org/10.4274/dir.2026.264329",
-            "topics": [
-                "foundation-models"
             ]
         },
         {

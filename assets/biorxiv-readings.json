@@ -1,6 +1,28 @@
 {
-    "refreshed": "2026-12-31",
+    "refreshed": "2027-01-01",
     "articles": [
+        {
+            "doi": "10.64898/2026.12.30.777575",
+            "title": "When Recombinant Membrane Protein Purification Misleads: Unexpected optimization of bacterial cAMP receptor and Zin-T/YodA proteins in membrane mimetics for solution NMR spectroscopy.",
+            "date": "2026-12-31",
+            "authors": "Shrestha P, Buck M.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.30.777575",
+            "topics": [
+                "systems-biology"
+            ]
+        },
+        {
+            "doi": "10.64898/2026.12.30.777536",
+            "title": "Comparative Genomic and Systems-Biology Characterisation of Neurobehavioural and Heat-Stress Candidate Genes (BDNF, HSPA2, CRH, CRHR2) Underlying Seasonal Nest-Building in the Baya Weaver (Ploceus philippinus)",
+            "date": "2026-12-31",
+            "authors": "Nadeem M, Abideen ZU.",
+            "venue": "bioRxiv",
+            "link": "https://doi.org/10.64898/2026.12.30.777536",
+            "topics": [
+                "systems-biology"
+            ]
+        },
         {
             "doi": "10.64898/2026.12.26.776785",
             "title": "Spatially Controlled Stem Cell Differentiation in 3D-Printed Scaffolds for Osteochondral Tissue Engineering",
@@ -63,28 +85,6 @@
             "authors": "Danko RP, Kutuva AR, Faeder JR.",
             "venue": "bioRxiv",
             "link": "https://doi.org/10.64898/2026.12.15.772956",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.19.775482",
-            "title": "Regulation of RhoA Dynamics at the Lamellipodia by ARHGAP29/Rap2 Complex During Cell Migration",
-            "date": "2026-12-22",
-            "authors": "Neumann A, Sampath R, Menjivar D, Prekeris R.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.19.775482",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.64898/2026.12.19.775237",
-            "title": "Predictable perturbations have good neighbors",
-            "date": "2026-12-22",
-            "authors": "Presman S, Jones BC, Platig J.",
-            "venue": "bioRxiv",
-            "link": "https://doi.org/10.64898/2026.12.19.775237",
             "topics": [
                 "systems-biology"
             ]
