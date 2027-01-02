@@ -1,136 +1,458 @@
 {
-    "refreshed": "2026-12-30",
+    "refreshed": "2027-01-02",
     "articles": [
         {
-            "doi": "10.48550/arxiv.2612.45656",
-            "title": "Statistical Mechanics of Guided Reasoning",
-            "date": "2026-12-28",
-            "authors": "Shi, Cheng; Pan, Liming; Dokmanić, Ivan",
+            "doi": "10.48550/arxiv.2612.51150",
+            "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+            "date": "2026-12-31",
+            "authors": "Huang, Ruiyang; Wang, Chenxi; Wei, Lei; Liu, Fengrui; Wang, Haoyu; Wu, Junxiang; Zhang, Tinghe; Wu, Yifan; Li, Ying",
             "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45656",
+            "link": "https://doi.org/10.48550/arxiv.2612.51150",
             "topics": [
                 "foundation-models"
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.45647",
-            "title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection",
-            "date": "2026-12-28",
-            "authors": "Abdallah, Mustafa",
+            "doi": "10.48550/arxiv.2612.51117",
+            "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+            "date": "2026-12-31",
+            "authors": "Xu, Zixiang; Peng, Yuyang; Yu, Chenxiao; Li, Jiate; Zhao, Yue",
             "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45647",
+            "link": "https://doi.org/10.48550/arxiv.2612.51117",
             "topics": [
                 "foundation-models"
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.45639",
-            "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
-            "date": "2026-12-28",
-            "authors": "Venkataraman, Abhinav Shankaranarayanan; Nikolakopoulos, Athanasios N.; Kumaraswamy, Vishwanath; Zhang, Tao; Chander, Sarath; Saboo, Rohit; Khan, Suleiman A.",
+            "doi": "10.48550/arxiv.2612.51102",
+            "title": "Deductive Numerics: Mathematical Reasoning as a Computational Resource",
+            "date": "2026-12-31",
+            "authors": "Feischl, Michael; Neumann, Stefan",
             "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45639",
+            "link": "https://doi.org/10.48550/arxiv.2612.51102",
             "topics": [
                 "foundation-models"
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.45611",
-            "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
-            "date": "2026-12-28",
-            "authors": "Huang, You-Liang; Pan, Yi; Tan, Cheng; Hu, Yigong",
+            "doi": "10.48550/arxiv.2612.51100",
+            "title": "Temporal Awareness as a Theoretical and Empirical Framework for Understanding Human-Autonomy Interactions",
+            "date": "2026-12-31",
+            "authors": "Rantanen, Esa M.",
             "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45611",
-            "topics": [
-                "foundation-models"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45585",
-            "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
-            "date": "2026-12-28",
-            "authors": "Ai, Letian; Kolandaivelu, Aravindan; Tokuda, Junichi; Chen, Yue",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45585",
-            "topics": [
-                "foundation-models"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45583",
-            "title": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
-            "date": "2026-12-28",
-            "authors": "Wei, Cunyang; Singhania, Prajwal; Bhatele, Abhinav; Huang, Yafan",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45583",
-            "topics": [
-                "foundation-models"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45564",
-            "title": "A two-level graph-kernel Fourier neural operator for multiscale operator learning",
-            "date": "2026-12-28",
-            "authors": "Zhang, Yeyu; Mou, Changhong",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45564",
-            "topics": [
-                "piml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45560",
-            "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
-            "date": "2026-12-28",
-            "authors": "Chen, Xuan; Wang, Shuo; Zhang, Yi; Jung, Wendy; Song, Rui; Cai, Hengrui; Zhang, Wei; Zeng, Di; Gao, Vincent",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45560",
-            "topics": [
-                "foundation-models"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45554",
-            "title": "OrderAlign: What Does Reasoning Distillation Actually Transfer in No-Reference Image Quality Assessment?",
-            "date": "2026-12-28",
-            "authors": "Zhang, Yu; Wang, Fangchuan; Zhao, Hongtian",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45554",
-            "topics": [
-                "foundation-models"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45478",
-            "title": "Machine Learning-Based Radon Monitoring System",
-            "date": "2026-12-28",
-            "authors": "Valcarce, Diego; Alvarellos, Alberto; Rabuñal, Juan Ramón; Dorado, Julián; Gestal, Marcos",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45478",
+            "link": "https://doi.org/10.48550/arxiv.2612.51100",
             "topics": [
                 "ml"
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.45466",
-            "title": "Self-Supervised Learning for Mapping of Space-charge Distortions in Liquid Argon Time Projection Chambers",
-            "date": "2026-12-28",
-            "authors": "Cleeve, Jack; Chung, Seokju; Tandon, Svanik; Karagiorgi, Georgia",
+            "doi": "10.48550/arxiv.2612.51084",
+            "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+            "date": "2026-12-31",
+            "authors": "Wang, Zhenyu; Nirjon, Shahriar",
             "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45466",
+            "link": "https://doi.org/10.48550/arxiv.2612.51084",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51082",
+            "title": "The Weight of Intelligence: How Many Experts Does a Robot Need?",
+            "date": "2026-12-31",
+            "authors": "Yang, Zaijia; Zhang, Chuanrui; Liu, Dikai; Shi, Lu; Zhang, Ruihua; Wang, Duomin; Wang, Ziwei",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51082",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51071",
+            "title": "TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations",
+            "date": "2026-12-31",
+            "authors": "Su, Chang; Huang, Shuhe; Xia, Zeyu; Liu, Xiaolong; Yu, Ranyi; Li, Dangdang; Guo, Chenyang; Zhan, Yifei; Su, Hang; Ma, Daolin; Zhu, Jun",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51071",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51069",
+            "title": "AI-Based, Hybrid and Classical PDE Solvers for Porous-Media Flow in Petroleum Engineering: A Critical Systematic Review with Verified Case Studies",
+            "date": "2026-12-31",
+            "authors": "Huang, Yingchao; Peng, Mengyuan; Yao, Shanshan; Zeng, Fanhua",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51069",
+            "topics": [
+                "pde",
+                "ml",
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51065",
+            "title": "Sharp energy estimates for the elastic confinement problem",
+            "date": "2026-12-31",
+            "authors": "Conti, Sergio; Maggi, Francesco",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51065",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51060",
+            "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+            "date": "2026-12-31",
+            "authors": "Çelik, Eyüpcan; Güllü, Mehmet Kemal",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51060",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51051",
+            "title": "Emergence of wave dynamics from Anosov geodesic flows",
+            "date": "2026-12-31",
+            "authors": "Faure, Frédéric",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51051",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51039",
+            "title": "Continuous-time dynamical systems corresponding to dioecious and multi-locus populations",
+            "date": "2026-12-31",
+            "authors": "Diyorov, Abduqahhor M.",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51039",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.51005",
+            "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+            "date": "2026-12-31",
+            "authors": "Xing, Xin; Gasper, William; Chi, Zhikai; Wachsmann, Megan B.; Ligorio, Matteo; Ghersi, Dario",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.51005",
+            "topics": [
+                "foundation-models"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50962",
+            "title": "The anisotropic Calderón problem for quasilinear elliptic equations with local data",
+            "date": "2026-12-31",
+            "authors": "Lin, Yi-Hsuan",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50962",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50927",
+            "title": "A universal model for quasiparticle electronic structure",
+            "date": "2026-12-31",
+            "authors": "Wang, Si-Yu; Gong, Xin-Gao; Yang, Ji-Hui",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50927",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50858",
+            "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
+            "date": "2026-12-31",
+            "authors": "Yang, Muchun; Huang, Xi; Luo, Di",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50858",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50810",
+            "title": "Evaluating the Contribution of Entangling Gates to Variational Quantum Machine Learning: Controlled Ablations and 145-Qubit Hardware Validation",
+            "date": "2026-12-31",
+            "authors": "Billah, Hussain; Sarker, Md Murad Hossain; Masud, Nasrullah; Hasan, Mahmudul",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50810",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50794",
+            "title": "Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials",
+            "date": "2026-12-31",
+            "authors": "Lin, Ruixiang; Xiao, Bojun; Xia, Guang-Jie",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50794",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50688",
+            "title": "LaMPlace: Learning to Optimize Cross-Stage Metrics in Macro Placement",
+            "date": "2026-12-31",
+            "authors": "Geng, Zijie; Wang, Jie; Liu, Ziyan; Xu, Siyuan; Tang, Zhentao; Kai, Shixiong; Yuan, Mingxuan; Hao, Jianye; Wu, Feng",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50688",
+            "topics": [
+                "ml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50603",
+            "title": "A Study of the Nonlinear Dynamics of Alternating Least Squares as Applied to Bayesian Subspace Identification",
+            "date": "2026-12-31",
+            "authors": "Mesquita, Alexandre Rodrigues",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50603",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50600",
+            "title": "Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks",
+            "date": "2026-12-31",
+            "authors": "Crăciun, Alexandru; Ghoshdastidar, Debarghya; Ramaswamy, Harish Guruprasad",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50600",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50524",
+            "title": "A Geometric Characterization of Boundary Controllability for Hyperbolic Conservation Laws",
+            "date": "2026-12-31",
+            "authors": "Zhuo, Yuesheng; Liu, Zhaobo; Huang, Feizheng",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50524",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50478",
+            "title": "Complexity and Stability of a Bump Function Based Temperature dependent Plankton system",
+            "date": "2026-12-31",
+            "authors": "Kumar, Dheeraj; Basak, Poulomi; Kumawat, Abhishek; Tripathi, Jai Prakash; Tiwari, Satish Kumar",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50478",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50477",
+            "title": "Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most",
+            "date": "2026-12-31",
+            "authors": "Nishihashi, Naoshi",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50477",
             "topics": [
                 "piml"
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.45463",
-            "title": "Adapting Quantum Codes to New Errors",
-            "date": "2026-12-28",
-            "authors": "Bao, Ning; Ferko, Christian; March, Jacob",
+            "doi": "10.48550/arxiv.2612.50208",
+            "title": "Singularities of integrable dynamical systems: A survey from a personal perspective",
+            "date": "2026-12-31",
+            "authors": "Zung, Nguyen Tien",
             "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45463",
+            "link": "https://doi.org/10.48550/arxiv.2612.50208",
             "topics": [
-                "ml"
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50091",
+            "title": "From plasma echoes to nonlinear particle trapping and coherent waves near stable equilibria in Vlasov-Poisson",
+            "date": "2026-12-31",
+            "authors": "Bedrossian, Jacob",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50091",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.50062",
+            "title": "Safety Certificates for Systems with Memory: Applications to Fractional-Order Dynamics",
+            "date": "2026-12-31",
+            "authors": "Zhang, Xiaole; Shiu, Ruey-An; Jing, Haoming; Xiao, Xiongye; Bogdan, Paul; Nakahira, Yorie",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.50062",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49983",
+            "title": "An operator iteration method based on neural networks for solving nonsymmetric partial differential equations to machine precision",
+            "date": "2026-12-31",
+            "authors": "Sun, Yi; Xu, Zhaodong; Sheng, Zhiqiang",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49983",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49940",
+            "title": "Time-Dependent Exponents for Prescribed Convergence and Stabilization of Nonlinear Dynamical Systems",
+            "date": "2026-12-31",
+            "authors": "Grushkovskaya, Victoria; Zuyev, Alexander",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49940",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49922",
+            "title": "The balance equation of physics information: Can physics-informed machine learning and experimental observations give you a unique system state?",
+            "date": "2026-12-31",
+            "authors": "Lin, Li; Keidar, Michael",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49922",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49852",
+            "title": "Spectral Correspondence and Bifurcation Analysis of Differential-Algebraic Equations via Stabilized ODE Completions",
+            "date": "2026-12-31",
+            "authors": "Shi, Qiyao; Li, Mingwu",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49852",
+            "topics": [
+                "dynamical-systems"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49831",
+            "title": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
+            "date": "2026-12-31",
+            "authors": "Kim, Heechang; Myeong, Seojun; Lim, Jae Hyuk; Yeo, Kyongmin; Choi, Minseok",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49831",
+            "topics": [
+                "pde",
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49699",
+            "title": "A Fourier-Based PINN-FNO Composite Solver for Fractional Advection-Diffusion: Toward Multi-Dimensional Problems",
+            "date": "2026-12-31",
+            "authors": "Gong, Tian; Xu, Pengbo; Zhao, Lijing; Zhu, Huimin",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49699",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49637",
+            "title": "Physics-Informed Neural Network for Temperature Estimation of Liquid Cooled Multi-Chip Packages",
+            "date": "2026-12-31",
+            "authors": "Xu, Hefei; Liu, Zheng",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49637",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49623",
+            "title": "Ground States to Rotating Bose-Einstein Condensates with Repulsive Perturbation in $\\R^2$",
+            "date": "2026-12-31",
+            "authors": "Gou, Tianxiang",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49623",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49561",
+            "title": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
+            "date": "2026-12-31",
+            "authors": "Du, Wenpu; Xu, Wenzheng",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49561",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49544",
+            "title": "Improving Observability of Merchant Vessel Daily Operational Reports using Physics-informed methods and sequential Bayesian estimation",
+            "date": "2026-12-31",
+            "authors": "Jha, Shailesh. S.; Agarwal, Atul; Samant, Hrishikesh; Upadhyay, Devesh",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49544",
+            "topics": [
+                "piml"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.49379",
+            "title": "Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions",
+            "date": "2026-12-30",
+            "authors": "Arampatzis, Georgios; Dashti, Masoumeh; Katsarakis, Stylianos; Makridakis, Charalambos",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.49379",
+            "topics": [
+                "pde"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.46747",
+            "title": "An Early Existence Proof in Consumer Theory: A Critical Reassessment of Luigi Amoroso (1928)",
+            "date": "2026-12-29",
+            "authors": "Basile, Achille; Tonin, Simone",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.46747",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.46173",
+            "title": "Small-amplitude finite-depth Stokes waves are longitudinally unstable",
+            "date": "2026-12-29",
+            "authors": "Yang, Zhao",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.46173",
+            "topics": [
+                "mathematics"
+            ]
+        },
+        {
+            "doi": "10.48550/arxiv.2612.45725",
+            "title": "Additive-Solvent Cross-Reactivity Alters Gas Evolution and Interphase Formation as Revealed by Electrochemical Reaction Networks",
+            "date": "2026-12-29",
+            "authors": "Park, Jihye; Ling, Handong; Wang, Yinhe; Hannah, Daniel; Xu, Kang; Persson, Kristin A.",
+            "venue": "arXiv",
+            "link": "https://doi.org/10.48550/arxiv.2612.45725",
+            "topics": [
+                "systems-biology"
             ]
         },
         {
@@ -145,259 +467,6 @@
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.45460",
-            "title": "Modeling Weak-Strong Beam-Beam Maps with Scaled Symplectic Neural Networks",
-            "date": "2026-12-28",
-            "authors": "Fung, William; Hao, Yue; Xu, Derong; Kan, Yi-Kai",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45460",
-            "topics": [
-                "dynamical-systems"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45453",
-            "title": "Physics-Informed Randomly Masked Observers for CBF-Based UAV Control Under Continuous Measurement Loss and Model Mismatch",
-            "date": "2026-12-28",
-            "authors": "Wu, Guanlin; Hwang, Sounghwan; Guo, Yifan; Pant, Kartik A.; Cho, Minhyun; Hwang, Inseok",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45453",
-            "topics": [
-                "piml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45450",
-            "title": "Machine Learning uncovers new regions of Aligned 2HDM parameter space",
-            "date": "2026-12-28",
-            "authors": "Matos, João A. C.; Silva, João P.",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45450",
-            "topics": [
-                "ml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45381",
-            "title": "A Theory of Collective Communications",
-            "date": "2026-12-28",
-            "authors": "Yang, Ryan",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45381",
-            "topics": [
-                "ml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45264",
-            "title": "Quantum thermometry, geometric quantum speed limits, and nonlinear qubits",
-            "date": "2026-12-28",
-            "authors": "da Silva, Lucas Lucena; Pires, Diego Paiva",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45264",
-            "topics": [
-                "dynamical-systems"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45234",
-            "title": "Natural Riemannian Non-Linear Conjugate Gradient Method",
-            "date": "2026-12-28",
-            "authors": "Klug, Nikolas; Sato, Hiroyuki; Uschmajew, André",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45234",
-            "topics": [
-                "piml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45200",
-            "title": "Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks",
-            "date": "2026-12-28",
-            "authors": "Banerjee, Sourav; Dhadwal, Renu; Panda, Satyananda",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45200",
-            "topics": [
-                "piml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45105",
-            "title": "Percolation and Hidden Structural Transitions in Amorphous Silicon",
-            "date": "2026-12-28",
-            "authors": "Zhibin, Xu; Mengmeng, Li; Xipeng, Wang; Huijun, Zhang; Yilong, Han",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45105",
-            "topics": [
-                "ml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45077",
-            "title": "Generalization through Bayesian Prediction in Diffusion Models",
-            "date": "2026-12-28",
-            "authors": "Takahashi, Tomoei",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45077",
-            "topics": [
-                "ml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45037",
-            "title": "Sharp universal estimates and critical perturbations for semilinear elliptic equations on Riemannian manifolds",
-            "date": "2026-12-28",
-            "authors": "Dung, Ha Tuan",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45037",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45008",
-            "title": "Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys",
-            "date": "2026-12-28",
-            "authors": "Xu, Duo; Guan, Yilun; Martin, Peter G.; Speagle, Joshua S.; Zhu, Ye",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45008",
-            "topics": [
-                "piml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44902",
-            "title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
-            "date": "2026-12-28",
-            "authors": "Woo, Jeheon",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44902",
-            "topics": [
-                "piml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44900",
-            "title": "Uniqueness for scalar conservation laws with divergence-measure flux",
-            "date": "2026-12-28",
-            "authors": "Crasta, Graziano; De Cicco, Virginia",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44900",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44799",
-            "title": "Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis",
-            "date": "2026-12-28",
-            "authors": "Häußer, Alexander",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44799",
-            "topics": [
-                "dynamical-systems"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44687",
-            "title": "Polynomial tractability through nonlinear Monte Carlo: Gradient dependent semilinear heat equations can be solved without the curse of dimensionality",
-            "date": "2026-12-28",
-            "authors": "Beretti, Thomas; Do, Thang; Fernández-Hernández, Alberto; Jentzen, Arnulf; Kuckuck, Benno",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44687",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44597",
-            "title": "Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training",
-            "date": "2026-12-28",
-            "authors": "von Bargen, Kevin",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44597",
-            "topics": [
-                "piml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44478",
-            "title": "Adhesion of rough surfaces and Burgers equation: exact results, bounds and the loss of stickiness",
-            "date": "2026-12-28",
-            "authors": "Ciavarella, Michele",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44478",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44410",
-            "title": "Existence and symmetry of solutions to elliptic equations involving the fractional-logarithmic Laplacian",
-            "date": "2026-12-28",
-            "authors": "Wang, YIng; Chen, Huyuan; Wang, Wanwan",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44410",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44365",
-            "title": "Global regularity for nondivergence elliptic equations with singular lower-order terms on $C^{1,α}$ domains",
-            "date": "2026-12-28",
-            "authors": "Jung, Pilgyu",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44365",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44331",
-            "title": "Ergodic optimization for random dynamical systems",
-            "date": "2026-12-28",
-            "authors": "Cheng, Dandan; Li, Zhiming; Tang, Dingxuan; Zhang, Yiwei",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44331",
-            "topics": [
-                "dynamical-systems"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44152",
-            "title": "A Fifth-Order Finite Volume HWENO Method for Hyperbolic Conservation Laws on Curved-edge Meshes",
-            "date": "2026-12-28",
-            "authors": "Zhu, Linhao; Cai, Chaoyi; Zhao, Zhuang; Qiu, Jianxian",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44152",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45402",
-            "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
-            "date": "2026-12-27",
-            "authors": "Zhang, Yingxiao; Duan, Jiaxin; Zou, Yue; Feng, Ke; Xiao, Jing",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45402",
-            "topics": [
-                "ml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.44036",
-            "title": "An Excursion into Inverse Problems for Nonlinear PDEs",
-            "date": "2026-12-27",
-            "authors": "Ren, Kui",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.44036",
-            "topics": [
-                "pde"
-            ]
-        },
-        {
             "doi": "10.48550/arxiv.2612.43711",
             "title": "Efficiency-accuracy trade-off in template copying",
             "date": "2026-12-27",
@@ -409,50 +478,6 @@
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.43534",
-            "title": "Learning Temporal and Topological Representations for Nonlinear Time Series Classification Using a Hybrid CNN TDA Fusion Framework",
-            "date": "2026-12-27",
-            "authors": "Girdhar, Niket; Antosh, B Rishab",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.43534",
-            "topics": [
-                "dynamical-systems"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.45395",
-            "title": "Fermisurf: A Large-Scale First-Principles Database, Open-Source Tools, and Machine-Learning Models for Fermi Surfaces",
-            "date": "2026-12-26",
-            "authors": "Kwon, Seojun; Choudhary, Kamal",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.45395",
-            "topics": [
-                "ml"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.42972",
-            "title": "A Cumulative-Exposure Logarithm Law for Nonautonomous Dynamical Systems",
-            "date": "2026-12-26",
-            "authors": "Galatolo, Stefano; Marinucci, Antonio",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.42972",
-            "topics": [
-                "dynamical-systems"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.42520",
-            "title": "Uniformly Behaved Sequences and Ergodicity",
-            "date": "2026-12-26",
-            "authors": "Jiang, Yunping; Liu, Jessica; Xing, Hao",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.42520",
-            "topics": [
-                "dynamical-systems"
-            ]
-        },
-        {
             "doi": "10.48550/arxiv.2612.42287",
             "title": "Reaction machines: universality, memory and complexity of biomolecular computation",
             "date": "2026-12-25",
@@ -461,17 +486,6 @@
             "link": "https://doi.org/10.48550/arxiv.2612.42287",
             "topics": [
                 "systems-biology"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.42189",
-            "title": "On the Difficulty of Linearizing the Allen-Cahn Equation for Quantum Acceleration",
-            "date": "2026-12-25",
-            "authors": "Endo, Katsuhiro",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.42189",
-            "topics": [
-                "dynamical-systems"
             ]
         },
         {
@@ -541,17 +555,6 @@
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.37104",
-            "title": "Brief Announcement: On the Linearity of the Number of Mediators of Co-dependent Microbial Consortia",
-            "date": "2026-12-22",
-            "authors": "Fuegger, Matthias; Nowak, Thomas; Vincent, Noé",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.37104",
-            "topics": [
-                "systems-biology"
-            ]
-        },
-        {
             "doi": "10.48550/arxiv.2612.36764",
             "title": "A unified framework for the analysis, numerical approximation and model reduction of linear operator equations, Part II: Numerical approximation and applications",
             "date": "2026-12-22",
@@ -585,17 +588,6 @@
             ]
         },
         {
-            "doi": "10.48550/arxiv.2612.30085",
-            "title": "Method of semi-discretization for solving fractional differential equation with deviated argument",
-            "date": "2026-12-18",
-            "authors": "Haloi, Rajib; Gogoi, Monuj",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.30085",
-            "topics": [
-                "mathematics"
-            ]
-        },
-        {
             "doi": "10.48550/arxiv.2612.28878",
             "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
             "date": "2026-12-17",
@@ -604,28 +596,6 @@
             "link": "https://doi.org/10.48550/arxiv.2612.28878",
             "topics": [
                 "math-education"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.28084",
-            "title": "The Riesz conjugate function problem for quasiconformal mappings",
-            "date": "2026-12-17",
-            "authors": "Chen, Jiaolong; Chen, Shaolin; Huang, Manzi; Li, Qianyun; Wang, Xiantao",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.28084",
-            "topics": [
-                "mathematics"
-            ]
-        },
-        {
-            "doi": "10.48550/arxiv.2612.27701",
-            "title": "Global existence of classical solutions to the compressible viscoelastic system with large initial data of spherical symmetry",
-            "date": "2026-12-17",
-            "authors": "Liu, Chun; Tan, Zhong; Wang, Yong; Yang, Jianquan",
-            "venue": "arXiv",
-            "link": "https://doi.org/10.48550/arxiv.2612.27701",
-            "topics": [
-                "mathematics"
             ]
         },
         {
